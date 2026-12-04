@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c2a3b">
+  <title>Polar Station: Pingu Mode (Nuit de l’Info)</title>
+  <link rel="stylesheet" href="pingu-game.css?v=mascot">
+</head>
+<body>
+  <nav data-pingu-role="none">
+    <strong>❄ Polar Station</strong>
+  </nav>
+
+  <main>
+    <h1>Polar Station</h1>
+    <p>
+      Eleven people, one generator and a very long winter. This page is the station’s cutaway, and you descend it
+      from the surface to the crevasse. Press the penguin button and Pingu will explore it for real.
+      <span class="fish" data-pingu-role="collectible">❄</span>
+    </p>
+
+    <h2 id="about" data-depth="0 m">Surface deck</h2>
+    <p>Every heading and paragraph here is a ledge. Walk along them, jump between them, or press Down to drop through.</p>
+    <hr>
+
+    <h2 id="log" data-depth="−14 m">Archive and ice wall</h2>
+    <div class="split">
+      <ul>
+        <li>Day 1: the supply sledge reaches the station</li>
+        <li>Day 2: <span class="fish" data-pingu-role="collectible">❄</span> core samples measured</li>
+        <li>Day 3: antenna repaired in a whiteout</li>
+        <li>Day 4: first hot meal in a week</li>
+      </ul>
+      <div class="wall" data-pingu-role="wall">Ice wall</div>
+    </div>
+    <p>This list is a ladder. Stand in front of it and press Up. The purple slab beside it is a wall you can jump off.</p>
+
+    <article class="card">
+      <h3>Springs and portals</h3>
+      <p>The orange button is a jump pad, so land on it to launch. Press <code>E</code> on the teal link to teleport.</p>
+      <button type="button">Bounce!</button>
+      <a href="#about" class="portal" data-pingu-role="portal">🌀 Warp to the surface</a>
+    </article>
+
+    <h2 id="workshop" data-depth="−31 m">Workshop</h2>
+    <p>Belly-slide (<code>Shift</code>) or throw a snowball (<code>F</code> or click) to shatter old markup and squash bugs.</p>
+
+    <div class="brick-row">
+      <span class="brick" data-pingu-role="brick">[legacy-html]</span>
+      <span class="brick" data-pingu-role="brick">[inline-font]</span>
+      <span class="brick" data-pingu-role="brick">[blink-tag]</span>
+    </div>
+
+    <div class="card">
+      <code class="bug" data-pingu-role="enemy" data-pingu-speed="1.8" data-pingu-range="90">🐛 404 Glitch Bug</code>
+      <p>Stomp it from above or hit it with a snowball. <span class="fish" data-pingu-role="collectible">❄</span></p>
+    </div>
+
+    <div class="conveyor" data-pingu-role="conveyor" data-pingu-speed="130">
+      &gt;&gt;&gt; FREIGHT BELT TO THE SOUTH DOCK &gt;&gt;&gt; STAND ON IT &gt;&gt;&gt;
+    </div>
+
+    <details>
+      <summary>🔐 The vault: bump it from below or press E</summary>
+      <p>Opened! A spare launcher was stored in here.</p>
+      <button type="button">🚀 Vault boost</button>
+    </details>
+
+    <p class="danger">⚠ Thin ice ahead. Hazards cost a heart.</p>
+    <p>Old plan: <del>stay indoors</del>. New plan: go outside. <span class="fish" data-pingu-role="collectible">❄</span></p>
+  </main>
+
+  <section class="deep">
+    <div class="wrap">
+      <h2 id="join" data-depth="−58 m">Crevasse</h2>
+      <p>The floor ends here. Type a word in the field to lay a bridge, or drag the slider to move the ice raft.</p>
+
+      <div class="row">
+        <div class="card"><h3>West ledge</h3></div>
+        <form><input type="text" placeholder="Type a word…" aria-label="Bridge word"></form>
+        <div class="card"><h3>East ledge <span class="fish" data-pingu-role="collectible">❄</span></h3></div>
+      </div>
+
+      <div class="slider-zone">
+        <label for="ice-slider"><strong>Slide the raft along the crevasse</strong></label>
+        <input id="ice-slider" type="range" min="0" max="100" value="50" data-pingu-moves="#moving-ice" data-pingu-span="240">
+        <div id="moving-ice" class="card" data-pingu-role="platform">🛷 Ice raft</div>
+      </div>
+
+      <p>The bottom of the page is solid ground. Thanks for playing!</p>
+    </div>
+  </section>
+
+  <script src="pingu-game.js?v=mascot" defer></script>
+</body>
+</html>
